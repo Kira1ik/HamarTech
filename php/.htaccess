@@ -1,0 +1,11 @@
+# Keep configuration and storage helpers private on Apache hosts.
+<IfModule mod_authz_core.c>
+  <FilesMatch "^(config\.php|config\.local\.php|config\.local\.example\.php|storage\.php)$">
+    Require all denied
+  </FilesMatch>
+</IfModule>
+<IfModule !mod_authz_core.c>
+  <FilesMatch "^(config\.php|config\.local\.php|config\.local\.example\.php|storage\.php)$">
+    Deny from all
+  </FilesMatch>
+</IfModule>
