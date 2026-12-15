@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 66" role="img" aria-labelledby="title">
+  <title id="title">HamarTech</title>
+  <g stroke="#17143d" stroke-width="4" stroke-linejoin="round">
+    <path fill="#ff2898" d="M13 7h13l-6 23h15l6-23h14L42 59H29l5-20H19l-5 20H2Z"/>
+    <path fill="#c8a6ff" d="M42 7h13L42 59H29l5-20H23l3-10h11Z"/>
+    <path fill="#ffca4b" d="m31 15 5 15 15 5-17 7-9 15-3-17-15-6 17-6Z"/>
+  </g>
+  <text x="70" y="47" fill="#fcebdd" font-family="'Cooper Black', Georgia, serif" font-weight="900" font-size="35" letter-spacing="-1">HAMARTECH</text>
+</svg>
