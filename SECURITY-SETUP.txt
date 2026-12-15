@@ -1,0 +1,11 @@
+HAMARTECH 2027 — SERVER SECURITY
+
+The private php/config.local.php file is intentionally not included in this package.
+Do not upload a real API key to JavaScript, HTML, GitHub, or a public ZIP file.
+
+The PHP configuration already supports the server environment variable HAMARTECH_AI_KEY.
+Set the replacement key in the hosting control panel/server environment. If a local PHP
+configuration file is used instead, create php/config.local.php on the server only and
+never publish it.
+
+The key that was present in the original uploaded archive should be revoked and replaced.
